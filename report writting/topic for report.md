@@ -1,3 +1,4 @@
-
-1.  introduction: previous work introduce kori
-2. 
+অ আ ই ঈ উ ঊ ঋ এ ঐ ও ঔ 
+ক খ গ ঘ ঙ চ ছ জ ঝ ঞ 
+ক খ গ ঘ ঙ চ ছ জ ঝ ঞ 
+অ আ ই ঈ ই এ ঐ ও ঔ 

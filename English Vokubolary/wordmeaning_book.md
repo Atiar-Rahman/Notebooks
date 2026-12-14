@@ -6,6 +6,7 @@ Data communications refers to the transmission of this digital data between two 
 
 Below is the **Bangla meaning** and **parts of speech (POS)** for the important words in your paragraph.
 
+
 | Word               | Bangla Meaning               | Parts of Speech                    |
 | ------------------ | ---------------------------- | ---------------------------------- |
 | Data               | তথ্য, উপাত্ত                 | Noun                               |
